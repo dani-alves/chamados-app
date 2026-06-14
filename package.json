@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "dev": "npm --prefix backend run dev",
+    "seed": "npm --prefix backend run seed",
+    "prisma:validate": "npm --prefix backend exec prisma validate -- --schema backend/prisma/schema.prisma"
+  },
+  "dependencies": {
+    "@prisma/adapter-better-sqlite3": "^7.8.0",
+    "better-sqlite3": "^12.10.0"
+  }
+}
